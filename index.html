@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6cfd7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='86'%3E%E2%99%A1%3C/text%3E%3C/svg%3E">
+  <title>Zehra, İyi ki Doğdun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <style>
+:root{--pink:#f6cfd7;--rose:#d9476b;--deep:#5a1f33;--cream:#fff6f3;--ink:#3a1624}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.1}
+em{font-style:italic;color:var(--rose)}
+.noise{position:fixed;inset:0;pointer-events:none;opacity:.05;z-index:50;background-image:radial-gradient(#000 1px,transparent 1px);background-size:3px 3px}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.petal{position:absolute;top:-30px;color:var(--rose);opacity:.5;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+section{padding:110px 8vw;position:relative}
+.hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;background:linear-gradient(135deg,var(--pink),#fde9ec 60%,var(--cream));padding-top:120px}
+nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:24px 8vw}
+.brand{font-family:'Pacifico',cursive;font-size:28px;color:var(--rose);text-decoration:none}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--rose);font-weight:600;margin-bottom:18px}
+.eyebrow span{width:34px;height:2px;background:var(--rose)}
+h1{font-size:clamp(3rem,8vw,6.5rem);color:var(--deep)}
+.intro{margin:26px 0 34px;font-size:1.1rem;max-width:30em}
+.scroll-cue{display:inline-flex;align-items:center;gap:12px;color:var(--deep);text-decoration:none;font-weight:600}
+.scroll-cue b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--rose);color:#fff}
+.hero-art{position:relative;display:grid;place-items:center;min-height:380px}
+.orbit{position:absolute;border:1px dashed var(--rose);border-radius:50%;opacity:.5;animation:spin 30s linear infinite}
+.orbit-one{width:340px;height:340px}.orbit-two{width:440px;height:440px;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait{position:relative;width:250px;padding:34px 20px 24px;background:#fff;border-radius:130px 130px 24px 24px;text-align:center;box-shadow:0 24px 60px #d9476b33;transform:rotate(-3deg)}
+.portrait-spark{position:absolute;top:14px;right:30px;color:var(--rose)}
+.heart-face{width:130px;height:130px;margin:0 auto 14px;background:var(--pink);border-radius:50%;display:grid;place-items:center}
+.mini-heart{font-family:'Pacifico';font-size:56px;color:var(--rose)}
+.portrait p{font-family:'Playfair Display',serif;font-style:italic;color:var(--deep)}
+.date-stamp{position:absolute;bottom:40px;left:8vw;display:flex;align-items:baseline;gap:8px;color:var(--deep)}
+.date-stamp span{font:600 48px 'Playfair Display'}.date-stamp small{letter-spacing:.2em}
+.section-kicker{color:var(--rose);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(2rem,5vw,3.6rem);color:var(--deep)}
+.letter{max-width:900px;margin:auto}
+.letter-heading{margin-bottom:40px}
+.letter-card{position:relative;background:#fff;padding:48px 44px;border-radius:6px;box-shadow:0 20px 50px #5a1f3320;transform:rotate(-.6deg)}
+.paper-tape{position:absolute;top:-14px;left:50%;width:110px;height:28px;background:#f6cfd7cc;transform:translateX(-50%) rotate(2deg)}
+.letter-card p{margin-bottom:18px;font-size:1.05rem;max-width:62ch}
+.dear{font:italic 600 1.6rem 'Playfair Display',serif!important;color:var(--rose)}
+.signature{margin:28px 0 0!important;font-family:'Playfair Display',serif;font-style:italic}
+.signature span{color:var(--rose)}
+.memories{background:var(--pink)}
+.section-head{margin-bottom:44px}
+.memory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.memory-card{position:relative;background:#fff;border-radius:22px;padding:32px 26px}
+.memory-number{position:absolute;top:18px;right:22px;color:var(--pink);font:600 34px 'Playfair Display'}
+.memory-icon{font-size:34px;color:var(--rose);margin-bottom:14px}
+.memory-card h3{font-size:1.4rem;margin-bottom:8px;color:var(--deep)}
+.song{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--deep);color:#fff}
+.song h2{color:#fff}.song p{margin:16px 0}
+.record{width:min(340px,80%);aspect-ratio:1;margin:auto;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#222 3px 6px);display:grid;place-items:center;animation:spin 8s linear infinite;animation-play-state:paused}
+.record.playing{animation-play-state:running}
+.record-label{width:36%;aspect-ratio:1;border-radius:50%;background:var(--rose);display:grid;place-items:center;font:36px 'Pacifico'}
+.primary-button,.answer{border:0;border-radius:99px;padding:14px 28px;font:600 1rem 'DM Sans';cursor:pointer;background:var(--rose);color:#fff;transition:transform .2s}
+.primary-button:hover,.answer:hover{transform:translateY(-3px)}
+.final{display:grid;grid-template-columns:.7fr 1.3fr;gap:50px;align-items:center}
+.birthday-cake{position:relative;width:200px;height:220px;margin:auto}
+.cake-base{position:absolute;bottom:0;width:100%;height:90px;background:var(--rose);border-radius:14px}
+.cake-top{position:absolute;bottom:90px;left:14px;right:14px;height:60px;background:var(--pink);border-radius:14px 14px 0 0}
+.candle{position:absolute;bottom:150px;left:50%;width:10px;height:36px;margin-left:-5px;background:var(--deep);border-radius:3px}
+.flame{position:absolute;bottom:188px;left:50%;width:14px;height:22px;margin-left:-7px;background:#ffb347;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:flick .4s infinite alternate}
+@keyframes flick{to{transform:scale(1.15,.9) rotate(4deg)}}
+.final-copy p{margin:16px 0}
+.choices{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px}
+.answer.maybe{background:transparent;color:var(--deep);border:1.5px solid var(--rose)}
+.answer-result{font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;color:var(--rose);min-height:2em}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.hero,.song,.final{grid-template-columns:1fr}.date-stamp{display:none}.hero{gap:24px;padding-top:110px;padding-bottom:60px}.hero-art{min-height:320px}.orbit-one{width:290px;height:290px}.orbit-two{display:none}.portrait{width:230px}section{padding:80px 6vw}h1{font-size:clamp(2.5rem,12vw,4rem)}.intro br,.song-copy p br,.final-copy p br{display:none}.letter-card{padding:34px 24px;transform:none}.song{gap:36px}.record{width:min(260px,70%)}.choices{flex-direction:column}.answer,.primary-button{width:100%;min-height:48px}nav{padding:18px 6vw}}
+@media(max-width:380px){.letter-card{padding:28px 18px}.memory-card{padding:26px 20px}.portrait{width:210px}.orbit-one{width:260px;height:260px}}
+</style>
+</head>
+<body>
+  <div class="noise"></div>
+  <div id="petals" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="top">
+      <nav>
+        <a class="brand" href="#top">Z</a>
+      </nav>
+
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Bugün senin günün</p>
+        <h1>İyi ki varsın,<br><em>Zehra.</em></h1>
+        <p class="intro">Dünya senin doğduğun gün biraz daha güzel oldu. <br>Bu küçük sürpriz, içimde sana biriktirdiğim her şeyi getirdi.</p>
+        <a class="scroll-cue" href="#letter">
+          <span>Mektubu Oku</span>
+          <b>↓</b>
+        </a>
+      </div>
+
+      <div class="hero-art" aria-label="Zehra için kalp kartı">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portrait">
+          <div class="portrait-spark">✦</div>
+          <div class="heart-face">
+            <div class="mini-heart">Z</div>
+          </div>
+          <p>Doğum günün kutlu olsun</p>
+        </div>
+      </div>
+
+      <div class="date-stamp">
+        <span>14</span>
+        <small>ARALIK</small>
+      </div>
+    </section>
+
+    <section class="letter" id="letter">
+      <div class="letter-heading reveal">
+        <p class="section-kicker">Sana bir itirafım var</p>
+        <h2>Biraz geç kaldım.<br><em>Ama senden vazgeçmedim.</em></h2>
+      </div>
+      <article class="letter-card reveal">
+        <div class="paper-tape"></div>
+        <p class="dear">Sevgili Zehra,</p>
+        <p>5 ay uzun bir süre. Ama bazı insanlar zaman geçse de içimizden gitmiyor. Sen de benim için hep oradasın: küçük bir şarkıda, bir yerde gördüğüm renkte, bir kahkaha anında...</p>
+        <p>“Eşşeklik yaptım” diyebilirim ama aslında bu, yaptığım hataları hafifletmekten ibaret değil. Seni üzdüğüm için pişmanım. Seni tekrar aynı hislerle incitmemek için öğrenmeye, daha iyi olmaya çalışıyorum.</p>
+        <p>Bu sayfa kusursuz bir özür değil. Bu sadece, söylemek isteyip de söyleyemediğim bir not: <strong>senin iyi olman benim için hâlâ çok önemli.</strong></p>
+        <p class="signature">Sevgiyle,<br><span>iyi ki doğdun.</span></p>
+      </article>
+    </section>
+
+    <section class="memories">
+      <header class="section-head reveal">
+        <p class="section-kicker">Seninle güzel olan şeyler</p>
+        <h2>Bazı şeyler hiç eskimedi.</h2>
+      </header>
+      <div class="memory-grid">
+        <article class="memory-card reveal">
+          <div class="memory-number">01</div>
+          <div class="memory-icon">☾</div>
+          <h3>Gece Telefonları</h3>
+          <p>Saatlerce, gecelerce süren konuşmalar. Zamanın nasıl geçtiğini hiç anlamazdım.</p>
+        </article>
+        <article class="memory-card reveal">
+          <div class="memory-number">02</div>
+          <div class="memory-icon">✦</div>
+          <h3>Kahkahan</h3>
+          <p>Bir kahkahan, bütün günümü düzeltmeye yeterdi. Hâlâ kulağımda.</p>
+        </article>
+        <article class="memory-card reveal">
+          <div class="memory-number">03</div>
+          <div class="memory-icon">❀</div>
+          <h3>Seni Dinlemek</h3>
+          <p>Anlattığın en sıradan şey bile ilgimi çekerdi. Sesin hep iyi gelirdi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="song" id="song">
+      <div class="record reveal" id="record" aria-hidden="true">
+        <div class="record-label"><span>Z</span></div>
+      </div>
+      <div class="song-copy reveal">
+        <p class="section-kicker">Aklıma gelen şarkı</p>
+        <h2>“Ara sıra,<br><em>bazı bazı...”</em></h2>
+        <p>Bazen bir şarkı, söyleyemediğin her şeyi tek yerde anlatır. <br>Bir dinlemeni isterim.</p>
+        <button class="primary-button" id="songButton" type="button"><b id="songLabel">Şarkıyı Başlat</b> <span id="songIcon">▶</span></button>
+        <audio id="songAudio" src="sarki.mp3" preload="auto"></audio>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="birthday-cake reveal" aria-hidden="true">
+        <div class="flame"></div>
+        <div class="candle"></div>
+        <div class="cake-top"></div>
+        <div class="cake-base"></div>
+      </div>
+      <div class="final-copy reveal">
+        <p class="section-kicker">Bir dileğim var</p>
+        <h2>Zehra,<br><em>mutlu yaşlara.</em></h2>
+        <p>Her yaşın seninle daha güzel, daha umutlu olsun. <br>İstersen bir gün sakin sakin oturup bir kahve içelim, konuşalım mı?</p>
+        <div class="choices">
+          <button class="answer yes" id="yesButton" type="button">Olur, konuşalım <span>♡</span></button>
+          <button class="answer maybe" id="maybeButton" type="button">Biraz zaman lazım</button>
+        </div>
+        <p class="answer-result" id="answerResult" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+const $=id=>document.getElementById(id);
+const petals=$('petals');
+setInterval(()=>{const p=document.createElement('span');p.className='petal';p.textContent=['♡','✦','❀'][Math.floor(Math.random()*3)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(10+Math.random()*14)+'px';p.style.animationDuration=(8+Math.random()*8)+'s';petals.appendChild(p);setTimeout(()=>p.remove(),16000)},900);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* Şarkı */
+const audio=$('songAudio'),songBtn=$('songButton'),START=52;let seeked=false;
+function setUI(on){$('songLabel').textContent=on?'Duraklat':(seeked?'Devam Et':'Şarkıyı Başlat');$('songIcon').textContent=on?'❚❚':'▶';$('record').classList.toggle('playing',on)}
+songBtn.addEventListener('click',()=>{
+  if(audio.paused){
+    if(!seeked){seeked=true;const go=()=>{audio.currentTime=START};audio.readyState>=1?go():audio.addEventListener('loadedmetadata',go,{once:true})}
+    audio.play().catch(()=>{seeked=false;setUI(false)});
+  }else audio.pause();
+});
+audio.addEventListener('playing',()=>{if(seeked&&audio.currentTime<START-1&&!audio.dataset.fixed){audio.dataset.fixed='1';audio.currentTime=START}});
+audio.addEventListener('play',()=>setUI(true));
+audio.addEventListener('pause',()=>setUI(false));
+audio.addEventListener('ended',()=>{seeked=false;delete audio.dataset.fixed;setUI(false)});
+
+/* Yumuşak kaydırma */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cancel=false;['wheel','touchstart','keydown'].forEach(e=>addEventListener(e,()=>{cancel=true},{passive:true}));
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function smoothTo(el){
+  const start=scrollY,dist=el.getBoundingClientRect().top,dur=Math.min(2200,Math.max(1200,Math.abs(dist)*1.1));
+  if(reduce){scrollTo(0,start+dist);return}
+  cancel=false;let t0=null;
+  (function step(ts){t0??=ts;const p=Math.min((ts-t0)/dur,1);scrollTo(0,start+dist*ease(p));if(p<1&&!cancel)requestAnimationFrame(step)})(performance.now());
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const el=document.querySelector(a.getAttribute('href'));if(!el)return;
+  e.preventDefault();smoothTo(el);history.pushState(null,'',a.getAttribute('href'));
+}));
+
+/* Cevaplar */
+$('yesButton').onclick=()=>{$('answerResult').textContent='Çok sevindim. Sana her zaman iyi bir doğum günü diliyorum, Zehra. ♡'};
+$('maybeButton').onclick=()=>{$('answerResult').textContent='Tabii ki, acelemiz yok. Hazır olduğunda buradayım.'};
+</script>
+</body>
+</html>
